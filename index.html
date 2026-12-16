@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #14283f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #203d59;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+    }
+
+    nav a:hover {
+      color: orange;
+    }
+
+    .gioithieu {
+      background-color: #e2eaf1;
+      text-align: center;
+      padding: 35px;
+    }
+
+    .gioithieu h2 {
+      color: #e58d37;
+    }
+
+    .noidung {
+      width: 85%;
+      max-width: 1000px;
+      margin: 25px auto;
+    }
+
+    section {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      color: #14283f;
+      border-left: 5px solid #e58d37;
+      padding-left: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      border: 1px solid #ddd;
+      padding: 12px;
+    }
+
+    img, video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    audio {
+      max-width: 100%;
+    }
+
+    .lienket a {
+      display: inline-block;
+      color: #245b87;
+      margin: 8px;
+    }
+
+    footer {
+      background-color: #14283f;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      .noidung {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>MY PORTFOLIO</h1>
+  <p>Hồ sơ giới thiệu bản thân</p>
+</header>
+
+<nav>
+  <a href="#gioithieu">Giới thiệu</a>
+  <a href="#sothich">Sở thích</a>
+  <a href="#media">Thư viện</a>
+  <a href="#lienket">Liên kết</a>
+</nav>
+
+<div class="gioithieu" id="gioithieu">
+  <h2>XIN CHÀO! MÌNH LÀ LƯƠNG BÁ NHẬT</h2>
+  <p>Học sinh lớp 12 - Yêu thích công nghệ và sáng tạo</p>
+</div>
+
+<div class="noidung">
+
+  <section>
+    <h3>01. THÔNG TIN CÁ NHÂN</h3>
+
+    <table>
+      <tr>
+        <td>Họ và tên</td>
+        <td>Lương Bá Nhật</td>
+      </tr>
+
+      <tr>
+        <td>Ngày sinh</td>
+        <td>22/05/2009</td>
+      </tr>
+
+      <tr>
+        <td>Lớp</td>
+        <td>12C4</td>
+              </tr>
+
+              <tr>
+                <td>Sở thích</td>
+                <td>Nghe nhạc, chơi game, đọc truyện</td>
+              </tr>
+
+              <tr>
+                <td>Sở trường</td>
+                <td>Sử dụng máy tính, linh kiện máy tính</td>
+              </tr>
+              
+            </table>
+          </section>
+
+          <section id="sothich">
+            <h3>02. GIỚI THIỆU BẢN THÂN</h3>
+
+            <p>
+            Mình là một học sinh yêu thích khám phá
+              những điều mới mẻ. Mình luôn cố gắng
+              học tập, rèn luyện kỹ năng và phát triển
+              bản thân mỗi ngày.
+            </p>
+
+            <h3>MỤC TIÊU TƯƠNG LAI</h3>
+
+            <p>
+              Mình mong muốn có kiến thức tốt,
+              thành thạo công nghệ và đạt được
+              những ước mơ trong tương lai.
+            </p>
+          </section>
+
+          <section id="media">
+            <h3>03. HÌNH ẢNH YÊU THÍCH</h3>
+
+            <img src="anh.jpg"
+               alt="Hình ảnh yêu thích"
+               width="400">
+
+            <h3>ÂM THANH YÊU THÍCH</h3>
+
+            <audio controls>
+              <source src="nhac.mp3" type="audio/mpeg">
+            </audio>
+
+            <h3>VIDEO YÊU THÍCH</h3>
+
+            <video width="600" controls>
+              <source src="video.mp4" type="video/mp4">
+            </video>
+          </section>
+
+          <section id="lienket">
+            <h3>04. CÁC TRANG WEB HỮU ÍCH</h3>
+
+            <div class="lienket">
+              <ul>
+                <li>
+                  <a href="https://moet.gov.vn"
+                     target="_blank">
+                     Bộ Giáo dục và Đào tạo
+                  </a>
+                </li>
+
+                <li>
+                  <a href="https://www.microsoft.com"
+                     target="_blank">
+                     Microsoft - Công nghệ
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        </div>
+
+        <footer>
+          <p>MY PORTFOLIO - NĂM HỌC 2026-2027</p>
+          <p>Cảm ơn bạn đã ghé thăm!</p>
+        </footer>
+
+        </body>
+        </html>
